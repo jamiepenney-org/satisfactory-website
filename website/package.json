@@ -16,7 +16,7 @@
     "http-server": "14.1.1",
     "puppeteer": "^25.18.1",
     "typescript": "~7.0.2",
-    "vite": "^8.3.8",
+    "vite": "^8.4.0",
     "vite-plugin-open-graph": "^2.2.1"
   },
   "packageManager": "yarn@4.18.1"
