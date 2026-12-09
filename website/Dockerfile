@@ -13,7 +13,7 @@ COPY index.html tsconfig.json vite.config.ts ./
 
 RUN yarn run build
 
-FROM nginx:1.31.9-alpine AS prod
+FROM nginx:1.31.10-alpine AS prod
 
 # Remove default nginx website
 RUN rm -rf /usr/share/nginx/html/* /etc/nginx/conf.d/*
