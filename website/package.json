@@ -14,7 +14,7 @@
     "cytoscape": "^3.35.0",
     "cytoscape-klay": "^3.1.4",
     "http-server": "14.1.1",
-    "puppeteer": "^25.19.0",
+    "puppeteer": "^26.0.0",
     "typescript": "~7.0.2",
     "vite": "^8.4.0",
     "vite-plugin-open-graph": "^2.2.1"
